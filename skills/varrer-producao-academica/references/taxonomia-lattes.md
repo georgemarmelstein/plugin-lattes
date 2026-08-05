@@ -13,7 +13,8 @@
 > herdadas de `atualizar-lattes/references/campos-por-modulo.md` (DOM real, 02-03/08/2026).
 > **Consolidação desta taxonomia:** 04/08/2026. **Coleta complementar (ajuste pós-piloto):**
 > 04/08/2026 — adicionada a linha de comissões/GT/conselhos institucionais no Bloco C, a
-> partir de nova leitura de `esquema-oficial.md` e `api-lattes.md` §5/§8 (mesma coleta de
+> partir de nova leitura de `esquema-oficial.md` (máquina de origem) e de
+> `atualizar-lattes/references/api-lattes.md` §5/§8 (mesma coleta de
 > base, sem nova extração de fonte primária). **Ajuste pós-smoke-test (05/08/2026, varredura
 > Cíntia Brunetta):** incorporadas as lições operacionais — Crossref por ORCID,
 > tabelas desalinhadas de portais de transparência, PDF oficial do INPI/RPI.
@@ -54,7 +55,7 @@ disponível — **reconfirme na versão 2026 antes de qualquer uso normativo**.
 | Trabalho **completo** em anais de evento científico | Trabalhos publicados em anais de eventos | **Bibliográfica** (Doc. Área 2.2.1 "d", p. 28; Ficha 2.3.1 p. 9 e 2.4.2 p. 12) | site/anais do congresso (CONPEDI é o caso típico no Direito) · Even3 e Sympla (páginas de evento com link para anais) · repositório do promotor | Só o **trabalho completo** tem classe confirmada. Anais publicados ≠ palestra proferida: se não houve texto publicado, o lugar é "Apresentação de trabalho e palestra". |
 | Resumo ou resumo expandido em anais | Trabalhos publicados em anais de eventos | **(a confirmar)** — a fonte classifica apenas o "trabalho completo" | idem acima | Marque a natureza correta no formulário; não deixe passar como completo para inflar a Camada 1. |
 | Artigo em revista/boletim/jornal **profissional** | Artigos completos publicados em periódicos (se a revista é periódico com ISSN) · **ou** Texto em jornal ou revista (magazine) | **(a confirmar)** (Doc. Área 2.2.1 "g" e "h", p. 28; Ficha profissional 2.3.1 p. 21 agrupa sem separar) | site da revista profissional · Conjur, Jota, Migalhas, boletins de tribunais e de escolas judiciais · clipping do próprio tribunal | A escolha do módulo depende do **veículo ter ISSN e ser periódico**. Na dúvida, registre em `pendencias` em vez de chutar. |
-| Prefácio, posfácio, apresentação de obra alheia | Prefácio, posfácio | **demais** | ficha catalográfica / sumário da obra (Google Books) · página do livro no site da editora | O POST deste módulo é **instável** (ver `api-lattes.md` §8-A) — colete, mas espere fricção na gravação. |
+| Prefácio, posfácio, apresentação de obra alheia | Prefácio, posfácio | **demais** | ficha catalográfica / sumário da obra (Google Books) · página do livro no site da editora | O POST deste módulo é **instável** (ver `atualizar-lattes/references/api-lattes.md` §8-A) — colete, mas espere fricção na gravação. |
 | Tradução | Tradução | **demais** | catálogo da editora · ficha catalográfica | Não confunda com "Outra produção bibliográfica". |
 | Texto de divulgação em jornal/revista de circulação geral | Texto em jornal ou revista (magazine) | **demais** | arquivos online de jornais · coluna/blog jurídico · clipping institucional | Coluna recorrente rende **um item por texto**, não um item por coluna. |
 

@@ -5,9 +5,9 @@
 ```json
 {
   "professor": {
-    "nome": "George Marmelstein Lima",
-    "id_lattes": "K4746026P3",
-    "nomes_citacao": ["MARMELSTEIN, GEORGE", "LIMA, George Marmelstein"]
+    "nome": "Maria Exemplo da Silva",
+    "id_lattes": "K0000000X0",
+    "nomes_citacao": ["SILVA, M. E.", "EXEMPLO DA SILVA, Maria"]
   },
   "gerado_em": "2026-08-03",
   "janela": { "inicio": 2021, "fim": 2026 },

@@ -1,6 +1,6 @@
 ---
 name: varrer-producao-academica
-description: Varre a web em busca da produção acadêmica e técnica de um professor (artigos, livros, cursos, palestras, bancas) ainda não registrada no Currículo Lattes, e entrega dossiê legível + lote.json gravável pela skill atualizar-lattes. NÃO grava nada. Use quando o usuário pedir para descobrir/levantar/varrer a produção de um professor, montar dossiê de produção docente, verificar produção CAPES de docentes do mestrado da ENFAM, ou quando a atualizar-lattes precisar do modo varredura. Funciona para qualquer professor via CV público (Chrome MCP), sem sessão autenticada.
+description: Varre a web em busca da produção acadêmica e técnica de um professor (artigos, livros, cursos, palestras, bancas) ainda não registrada no Currículo Lattes, e entrega dossiê legível + lote.json gravável pela skill atualizar-lattes. NÃO grava nada. Use quando o usuário pedir para descobrir/levantar/varrer a produção de um professor, montar dossiê de produção docente, verificar a produção CAPES dos docentes de um programa de pós-graduação, ou quando a atualizar-lattes precisar do modo varredura. Funciona para qualquer professor via CV público (Chrome MCP), sem sessão autenticada.
 ---
 
 # Varrer produção acadêmica
@@ -20,7 +20,7 @@ aberta no CNPq: o inventário vem do CV público, não do CV autenticado.
 ## Entradas
 
 - **Nome do professor** + variações de citação (ex.: forma como assina artigos —
-  "MARMELSTEIN, GEORGE" além de "George Marmelstein Lima"). Pesquise por todas.
+  "SILVA, M. E." além de "Maria Exemplo da Silva"). Pesquise por todas.
 - **ID Lattes** (opcional) — acelera achar o CV público certo; sem ele, busque pelo nome.
 - **Janela temporal** — default **5 anos** (a régua do doutorado profissional é 2
   bibliográficas + 1 técnica nos últimos 5 anos; ver `references/taxonomia-lattes.md`,
