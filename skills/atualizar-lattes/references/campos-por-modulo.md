@@ -311,6 +311,7 @@ Também depende do dicionário de instituições.
 | `f_mes_fim` / `f_ano_fim` | text | fim |
 | `f_outras_inf` | textarea | |
 | `f_vinculo`, `f_cod_inst`, `f_cod_inst2`, `f_instold`, `f_inst_old`, `f_codinst` | hidden | resolução da instituição |
+| `f_seq_ativ`, `f_seq_hist` | hidden | sequenciais |
 
 **ARMADILHA: `f_vinc` trunca em 30 caracteres.** Descoberta em 04/08/2026 gravando a
 atividade do GT-IA/TRF5 (coordenação de grupo de trabalho registrada como atividade de
@@ -323,7 +324,6 @@ precisa ser inserido — e mesmo assim confirme reabrindo o registro depois, por
 de 30 caracteres pode valer também para o valor final armazenado. Trate `f_vinc`/o popup
 "Outro" como qualquer campo de lista: **grave, reabra, confira o texto completo**, não só a
 presença do item na lista.
-| `f_seq_ativ`, `f_seq_hist` | hidden | sequenciais |
 
 ---
 

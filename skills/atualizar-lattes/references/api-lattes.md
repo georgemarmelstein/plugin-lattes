@@ -1,7 +1,7 @@
 # API do Currículo Lattes — contrato da aplicação
 
-Engenharia reversa feita em 02/08/2026 sobre sessão autenticada do próprio titular
-(George Marmelstein Lima, ID Lattes `K4746026P3`, CV `7246502668786375`).
+Engenharia reversa feita em 02/08/2026 sobre sessão autenticada real do titular de
+origem do plugin (identificadores substituídos por `<idLattes>` nos exemplos).
 
 **Estado da verificação:** o fluxo completo — navegação, leitura, preenchimento e
 **gravação** — foi exercitado em sessão real em 03/08/2026, com **12 itens efetivamente
@@ -116,7 +116,7 @@ passo 3 na próxima vez.
 O mesmo nome de parâmetro significa três coisas diferentes:
 
 - `PKG_MENU.menu?f_cod=<32 hex>` → **token de sessão**
-- `pkg_artigo.lista?f_cod=K4746026P3` → **ID Lattes** do currículo
+- `pkg_artigo.lista?f_cod=<idLattes>` → **ID Lattes** do currículo
 - `form_metadata_ajax?f_cod=10.54795/...` → **DOI** consultado
 
 ## 3. Dirigindo a interface
@@ -132,7 +132,7 @@ robusto é **clicar o link do menu** e deixar a página montar a query (`LT.abri
 A forma abaixo serve para entender o mecanismo, não como receita:
 
 ```js
-modalCV1.setarUrl('pkg_evento.lista?f_cod=K4746026P3', true)   // abre a lista
+modalCV1.setarUrl('pkg_evento.lista?f_cod=<idLattes>', true)   // abre a lista
 // dentro da lista, o link "Incluir novo item" chama:
 self.parent.modalCV2.setarUrl('prc_tec_apres', true)           // abre o formulário
 ```

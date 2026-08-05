@@ -1,6 +1,6 @@
 ---
 name: atualizar-lattes
-description: Atualiza o Currículo Lattes do titular (quem instalou o plugin) no site do CNPq (wwws.cnpq.br/cvlattesweb) via Chrome MCP. Dois modos - varredura (delegada à skill varrer-producao-academica, que pesquisa a web e devolve o lote) ou pontual (o usuário dita o que incluir). Use SEMPRE que o usuário mencionar Lattes, currículo Lattes, CNPq, plataforma Lattes, "atualizar meu currículo", "botar no Lattes", "registrar essa palestra", "lançar esses cursos", "meu CV está desatualizado", ou pedir para varrer o que ele andou fazendo para lançar no currículo - mesmo sem dizer "Lattes" explicitamente, se o contexto for o currículo acadêmico do titular. Requer Chrome MCP ativo; a sessão no CNPq pode já existir ou ser aberta por login automático (credenciais gov.br em .env — ver references/api-lattes.md §2-A).
+description: Atualiza o Currículo Lattes do titular (quem instalou o plugin) no site do CNPq (wwws.cnpq.br/cvlattesweb) via Chrome MCP. Dois modos - varredura (delegada à skill varrer-producao-academica, que pesquisa a web e devolve o lote) ou pontual (o usuário dita o que incluir). Use SEMPRE que o contexto for o currículo acadêmico do titular - vale para toda a lista a seguir, mesmo sem a palavra Lattes - com menções a Lattes, currículo Lattes, CNPq, plataforma Lattes, "atualizar meu currículo", "botar no Lattes", "registrar essa palestra", "lançar esses cursos", "meu CV está desatualizado", ou pedido para varrer o que o titular andou fazendo. Requer Chrome MCP ativo.
 ---
 
 # Atualizar o Currículo Lattes
