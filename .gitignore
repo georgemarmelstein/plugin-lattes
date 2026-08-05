@@ -1,0 +1,8 @@
+# Credenciais NUNCA entram no repositório
+**/.env
+**/lattes.env
+
+# Lixo de sistema
+**/__pycache__/
+**/.DS_Store
+**/Thumbs.db

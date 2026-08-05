@@ -1,0 +1,13 @@
+{
+  "name": "lattes",
+  "owner": { "name": "George Marmelstein Lima" },
+  "metadata": { "description": "Plugin de manutenção do Currículo Lattes (varredura de produção acadêmica + gravação no CNPq)." },
+  "plugins": [
+    {
+      "name": "lattes",
+      "source": "./",
+      "description": "Varre a web atrás da sua produção acadêmica não registrada e grava os itens aprovados no seu Currículo Lattes.",
+      "version": "1.0.0"
+    }
+  ]
+}
