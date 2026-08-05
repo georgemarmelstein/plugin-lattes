@@ -2,6 +2,7 @@
   "name": "lattes",
   "version": "1.0.0",
   "description": "Mantém o Currículo Lattes atualizado: varre a web atrás da sua produção acadêmica ainda não registrada (com fonte verificável) e grava os itens aprovados diretamente no site do CNPq via Chrome.",
-  "author": { "name": "George Marmelstein Lima" },
+  "author": { "name": "George Marmelstein Lima", "email": "georgemlima@yahoo.com.br" },
+  "homepage": "https://github.com/georgemarmelstein/plugin-lattes",
   "keywords": ["lattes", "cnpq", "curriculo", "producao-academica", "capes"]
 }

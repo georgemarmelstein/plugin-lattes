@@ -28,7 +28,7 @@ Nenhuma instalação adicional (Python, Node etc.) é necessária.
 No Claude Code, digite:
 
 ```
-/plugin marketplace add <URL-ou-pasta-deste-repositório>
+/plugin marketplace add georgemarmelstein/plugin-lattes
 /plugin install lattes@lattes
 ```
 

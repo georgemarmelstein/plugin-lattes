@@ -1,6 +1,6 @@
 {
   "name": "lattes",
-  "owner": { "name": "George Marmelstein Lima" },
+  "owner": { "name": "George Marmelstein Lima", "email": "georgemlima@yahoo.com.br" },
   "metadata": { "description": "Plugin de manutenção do Currículo Lattes (varredura de produção acadêmica + gravação no CNPq)." },
   "plugins": [
     {
