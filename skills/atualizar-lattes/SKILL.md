@@ -34,8 +34,8 @@ Os dois convergem no mesmo funil: **inventário → proposta → confirmação e
 
 Abra `https://wwws.cnpq.br/cvlattesweb/PKG_MENU.menu` numa aba nova. Menu do CV
 carregado = sessão ativa, siga adiante. Voltou ao portal `lattes.cnpq.br` (é o que
-acontece sem sessão): se houver `.env` preenchido na raiz da skill, faça o **login
-automático** conforme `references/api-lattes.md` §2-A — entrada direta pela URL do
+acontece sem sessão): se houver `~/.claude/lattes.env` preenchido (ou, em
+desenvolvimento, um `.env` na raiz da skill), faça o **login automático** conforme `references/api-lattes.md` §2-A — entrada direta pela URL do
 Keycloak (nunca pelo portal, que dispara um alert que congela a extensão), domínio
 conferido antes de digitar, senha fora de qualquer saída, captcha/2FA devolvidos ao
 titular. Sem `.env`, peça ao titular que logue na aba e avise quando terminar.
@@ -203,8 +203,9 @@ sistema do governo.
 
 ## Arquivos desta skill
 
-- `.env` (criar a partir de `.env.example`) — credenciais gov.br do titular para o login
-  automático do Passo 0. Fora do git e do sync; lido só no momento do login.
+- `~/.claude/lattes.env` (criar a partir de `.env.example` desta skill) — credenciais
+  gov.br e identidade do titular para o login automático do Passo 0. Nunca versionado;
+  lido só no momento do login.
 - `references/api-lattes.md` — arquitetura, autenticação, mapa de packages, pegadinhas do
   sistema e como dirigir a interface. **Leia antes de abrir o navegador.**
 - `references/campos-por-modulo.md` — os campos de cada formulário e as tabelas de códigos
