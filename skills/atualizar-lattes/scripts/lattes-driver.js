@@ -294,6 +294,29 @@
     },
 
     /*
+     * Executa UM item de lote.json (contrato em varrer-producao-academica/references/
+     * contrato-lote.md): despacha pelo módulo. Módulos simples (texto livre, sem DOI/
+     * ISBN/dicionário) vão por LT.gravar; os demais devolvem {manual:true} para o fluxo
+     * guiado de references/executor-de-lote.md. UM item por chamada de javascript_tool.
+     */
+    executar: async function (item) {
+      var SIMPLES = [
+        'Apresentação de trabalho e palestra',
+        'Curso de curta duração ministrado',
+        'Participação em eventos, congressos, exposições, feiras e olimpíadas',
+        'Texto em jornal ou revista (magazine)',
+        'Entrevistas, mesas redondas, programas e comentários na mídia'
+      ];
+      var m = String(item && item.modulo || '');
+      if (SIMPLES.indexOf(m) === -1) return { manual: true, modulo: m,
+        motivo: 'módulo exige fluxo guiado (DOI, ISBN, dicionário ou peculiaridade) — ver executor-de-lote.md §2' };
+      var rotulo = m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[^\x00-\x7F]/g, '.');
+      var r = await LT.gravar(rotulo, Object.assign({}, item.campos));
+      if (r && typeof r === 'object') r.modulo = m;
+      return r;
+    },
+
+    /*
      * Fluxo completo de um item: abre o módulo, inclui, preenche, envia e CONFERE que o
      * item apareceu na lista. `dados` não precisa trazer f_autores_l — é injetado.
      * Módulos que exigem DOI/ISBN antes do formulário (livros, artigos) não passam por aqui.

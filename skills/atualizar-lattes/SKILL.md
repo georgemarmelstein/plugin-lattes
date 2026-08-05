@@ -137,6 +137,11 @@ em `scripts/lattes-driver.js`. O essencial:
 Se um item falhar (validação recusada, campo obrigatório oculto), **não force**: registre a
 falha, siga para o próximo e reporte no fim. Não invente valores para satisfazer o validador.
 
+**Lote com muitos itens** (veio de `lote.json` da varredura): siga o protocolo de
+`references/executor-de-lote.md` — arquivo de estado `lote-execucao.json` atualizado a
+cada item (é o que torna a execução retomável sem duplicata), ordem simples → DOI →
+ISBN → dicionário, e `LT.executar(item)` para os módulos simples.
+
 **Um item por chamada de `javascript_tool`.** Cada gravação leva ~25s; duas ou mais estouram
 o limite da chamada — e aí vem a armadilha real: **o timeout não interrompe o script**. Ele
 segue rodando em segundo plano e gravando. Se você reconferir a lista logo depois, verá um
@@ -208,6 +213,8 @@ sistema do governo.
   lido só no momento do login.
 - `references/api-lattes.md` — arquitetura, autenticação, mapa de packages, pegadinhas do
   sistema e como dirigir a interface. **Leia antes de abrir o navegador.**
+- `references/executor-de-lote.md` — protocolo para gravar um `lote.json` inteiro:
+  estado retomável, ordem de execução, tratamento de timeout e relatório.
 - `references/campos-por-modulo.md` — os campos de cada formulário e as tabelas de códigos
   (natureza da apresentação, meio de divulgação, etc.). Consulte ao montar um payload.
 - `scripts/lattes-driver.js` — helpers para injetar via `javascript_tool`: navegar entre
