@@ -190,7 +190,7 @@ Fechar sem gravar: `modalCV2.fechar()` e depois `modalCV1.fechar()`.
 | Bancas de trabalhos de conclusão | `pkg_banca_trab.lista` | — |
 | Bancas de comissões julgadoras | `pkg_banca_julg.lista` | — |
 | Revisor / corpo editorial / comitê | `pkg_revisor.lista` | — |
-| Prêmios e títulos | `pkg_premio.lista` | — |
+| **Prêmios e títulos** | `pkg_premio.lista` | `POST PKG_PREMIO.FORM` |
 | Licença maternidade/paternidade/adoção | `pkg_licenca.lista` | — |
 | Identificação de coautores | `pkg_identificacao_coautor.form` | — |
 | Foto do currículo | — | `POST PRC_UPLOAD_FOTO` (multipart) |

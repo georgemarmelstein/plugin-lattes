@@ -191,8 +191,20 @@ Também sem dicionário de instituições.
 | `f_titulo` | text | título do trabalho apresentado, se houver |
 | `f_titulo_en` | text | |
 
-Os rótulos de `F_FORMA`, `F_TPO`, `f_classif` e `F_COD_PROD` não foram capturados — leia as
-opções na hora, com `LT.opcoes('nome_do_campo')`.
+Opções capturadas em 22/10/2026:
+
+- `F_FORMA`: `38` Convidado · `39` Participante · `40` Ouvinte
+- `F_TPO`: **vazio até marcar `F_FORMA`** — para Convidado, as opções viram `Conferencista`,
+  `Simposista`, `Moderador`, `Avaliador`, `Homenageado` (o valor é o próprio rótulo)
+- `f_classif`: `I` Internacional · `N` Nacional · `R` Regional · `L` Local
+- `F_COD_PROD`: `A31` Congresso · `A32` Seminário · `A33` Simpósio · `A34` Oficina ·
+  `A35` Encontro · `A36` Olimpíada · `A37` Feira · `A38` Exposição · `A39` Outra
+
+**Sem `f_autores_l`** neste formulário — por isso `LT.gravar`/`LT.executar` falham aqui
+(injetam o campo e acusam "campo inexistente"). Fluxo manual: `LT.incluir()` →
+`LT.preencher({F_FORMA:'38'})` → esperar ~2s → `LT.preencher({F_TPO:..., ...})` →
+`LT.enviar()` → reabrir e conferir. A lista corta o nome do evento em 90 caracteres:
+confira pelo **início** do nome, não por uma palavra do fim.
 
 **Distinção que importa:** uma palestra que você *deu* vai em "Apresentação de trabalho e
 palestra". "Participação em eventos" é para quando você *participou* (como ouvinte,
@@ -311,7 +323,6 @@ Também depende do dicionário de instituições.
 | `f_mes_fim` / `f_ano_fim` | text | fim |
 | `f_outras_inf` | textarea | |
 | `f_vinculo`, `f_cod_inst`, `f_cod_inst2`, `f_instold`, `f_inst_old`, `f_codinst` | hidden | resolução da instituição |
-| `f_seq_ativ`, `f_seq_hist` | hidden | sequenciais |
 
 **ARMADILHA: `f_vinc` trunca em 30 caracteres.** Descoberta em 04/08/2026 gravando a
 atividade do GT-IA/TRF5 (coordenação de grupo de trabalho registrada como atividade de
@@ -324,6 +335,7 @@ precisa ser inserido — e mesmo assim confirme reabrindo o registro depois, por
 de 30 caracteres pode valer também para o valor final armazenado. Trate `f_vinc`/o popup
 "Outro" como qualquer campo de lista: **grave, reabra, confira o texto completo**, não só a
 presença do item na lista.
+| `f_seq_ativ`, `f_seq_hist` | hidden | sequenciais |
 
 ---
 
@@ -681,6 +693,24 @@ Como o campo (`document.querySelector('textarea')` no frame ativo) não tem `nam
 capturável pelo `LT.preencher()`, o fluxo é manual: setar `ta.value` via JS + disparar
 `input`/`change`, depois clicar Salvar (não precisa de `enviar()`/autores — não é módulo de
 produção, é um campo de perfil).
+
+## Prêmios e títulos
+
+**Lista** `pkg_premio.lista` · **POST** `pkg_premio.form` · form `GN_PREMIO` · 7 campos.
+Descoberto e gravado em 22/10/2026. O formulário mais simples do sistema: três campos de
+texto livre, sem dicionário e sem autores.
+
+| Campo | Observação |
+|---|---|
+| `f_titulo` | nome do prêmio/título/honraria |
+| `f_agencia` | entidade promotora — texto livre |
+| `f_ano` | |
+
+Fluxo: `LT.abrir('Pr.mios e t.tulos')` → `LT.incluir()` → `LT.preencher({...})` →
+`LT.enviar()` → reabrir e conferir. Não use `LT.gravar` (injeta `f_autores_l`, que não
+existe aqui). Finalista de prêmio ainda não decidido **não é prêmio** — espere o resultado.
+
+---
 
 ## Descobrindo um módulo ainda não mapeado
 
