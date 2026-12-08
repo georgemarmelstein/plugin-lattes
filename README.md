@@ -34,6 +34,12 @@ No Claude Code, digite:
 
 Reinicie a sessão do Claude Code após instalar.
 
+Para receber versões novas depois:
+
+```
+/plugin marketplace update lattes
+```
+
 ## Configuração (opcional, para login automático)
 
 Se quiser que o Claude faça o login no CNPq sozinho:
